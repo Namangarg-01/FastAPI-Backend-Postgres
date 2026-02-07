@@ -1,0 +1,34 @@
+-- SELECT * from "Products" WHERE "Id" IN (1,5,10); 
+-- Capitalization does not matter
+-- When working with varchar use '' to wrap up the value
+-- <> represents not equal to 
+-- Things become case sentitive when column names are assigned using "" 
+-- IN Keyword helps give many conditional values at once in a tuple [WHERE "Id" IN (1,5,10)]
+
+-- SELECT * FROM "Products" WHERE "Name" LIKE 'TV%'; That means any product name that starts with TV
+-- SELECT * FROM "Products" WHERE "Name" NOT LIKE 'TV%'; Giving all that does not start with TV and if % in front then ends with condition 
+-- SELECT * FROM "Products" WHERE "Name" LIKE '%e%'; Character anywhere in the string 
+
+-- SELECT * FROM "Products" ORDER BY "Id" desc, "Price"; --By default it is asc
+-- First order by Id then by Price which are having same values
+
+
+-- SELECT * FROM "Products" WHERE "Price" > 20 ORDER BY "Created_at" desc;
+-- INSERT INTO "Products" ("Name", "Price", "Inventory") VALUES ('Tortilla', 4, 1000);
+-- Inserting query in the Table "Products"
+-- Give Values in the same sequence as we are providing column names 
+-- SELECT * FROM "Products" WHERE "Name" = 'Tortilla'; 
+-- Names in the columns are case sensitive 
+
+-- INSERT INTO "Products" ("Name", "Price", "Inventory") VALUES ('Car', 100, 100), ('Truck', 50, 20) returning "Name";
+-- returning * gives the newely created entry as output
+-- SELECT * FROM "Products";
+-- Use set to set the newely updated values
+-- UPDATE "Products" SET "Name" = 'Flower', "Price"= 40 WHERE "Id" = 10;
+-- UPDATE "Products" SET "Name" = 'Rose' WHERE "Id" = 10 returning *;
+
+UPDATE "Products" SET "is_sale" = true WHERE "Id" > 15 returning *;
+
+ORM (Object Relational Manager):
+It is used by FastAPI to talk to the database using simple python code
+Sqlalchemy has nothing to do with FastAPI it is the standalone python library 

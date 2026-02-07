@@ -1,0 +1,8 @@
+Schema/ Pydantic models define the structure of a request & response 
+#important to match that the data provided to us are of correct datatype 
+This ensure that when a user wants to crate a post the request will only go through if it has a "title" and "content" in the body
+They help shape request and response in a specific way 
+
+SQLALCHEMY Models:
+Responsible for defining the columns of our "posts" tabel within postgres
+Is used to query, create, delete, and update entries within the database 
